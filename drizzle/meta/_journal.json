@@ -1,0 +1,62 @@
+﻿{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1785258221573,
+      "tag": "0000_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1785259569327,
+      "tag": "0001_add_products",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1785260102061,
+      "tag": "0002_add_stock_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1785260649175,
+      "tag": "0003_add_transactions",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1785261305693,
+      "tag": "0004_add_cash_books",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1785401970390,
+      "tag": "0005_update_role_to_officer",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1785413698454,
+      "tag": "0006_add-device-login-security",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1785421378636,
+      "tag": "0007_add_report_tables",
+      "breakpoints": true
+    }
+  ]
+}
